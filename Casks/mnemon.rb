@@ -6,31 +6,31 @@ cask "mnemon" do
     end
   end
 
-  version "0.2.17"
+  version "1.0.0"
 
   on_macos do
     on_arm do
-      sha256 "61b920804bb7762e92ed2892e9df576b1707c8b5102e5fbf294e46f9b3784441"
+      sha256 "6b649b7f788e74fda045635c8efc842f268be2e2b54dc7df9872ff7dbfdbfbc9"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7617c7693d48e4c1597c9b6c4738e6cb44d157a3a48c9e9e4e834a323229d57b"
+      sha256 "79ff61ca882714d2a7330bd8904f1418230856c3e5c76c41a8311d23980fcbb4"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b41455bbdef138c6b044beb4a5005c23dda663e6fc73225d2a9735c630244a21"
+      sha256 "862332171c1b6442cc76c99f73a0da3010401d002408a7f83f010e6ddff9ff1c"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c52721bafd54f6a170832619c5c60a2a0b462873bffeb1ab035acc48cedc8aa1"
+      sha256 "e07d1ac4b6f6d91d3d93f43ae9858aba52c3032389bf8bccfafd89ffe579fc4d"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "mnemon"
-  desc "Persistent memory and durable agency for LLM agents"
+  desc "Persistent memory for LLM agents"
   homepage "https://github.com/mnemon-dev/mnemon"
 
   livecheck do
