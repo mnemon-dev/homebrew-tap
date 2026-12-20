@@ -6,25 +6,25 @@ cask "mnemon" do
     end
   end
 
-  version "0.2.15"
+  version "0.2.16"
 
   on_macos do
     on_arm do
-      sha256 "1463b0bfbedf96ddfa4b5d7e4cc4cea01d8836c7b65d829a7a9e1fb9363ffdc4"
+      sha256 "1fec3319ebd90144febf2f30ddf0e2e644397c2d03025f31c7a6fb7230fe8891"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4c4d844bd2b28765eae3edfd8cae3de1b9e46eb2b926554478e306dae18bb9a4"
+      sha256 "9423fbbfa7d5b86daa51dff8a1005b714bb3155bd983e9ed6a42ac8e57d31e8f"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f9d60ff6fd11af65f8defbe8bd514a94cbd49496bfe13819a81f3156199fe49e"
+      sha256 "d864ebcc71f4bdc4c328d4c0e8b0e87ccad65f5715d2b673809dbb22416514a3"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "443828b35fa7ecd083446dedf3574e271ad917c4f23e172b7bda6c09bfc0bb0f"
+      sha256 "4cb30224c7497adba1932f1fae53aefa9b47659757d8dc2c6f91f32cd445b365"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon_#{version}_linux_amd64.tar.gz"
     end
   end
