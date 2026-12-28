@@ -6,25 +6,25 @@ cask "mnemon-horizon" do
     end
   end
 
-  version "1.0.0"
+  version "1.0.1"
 
   on_macos do
     on_arm do
-      sha256 "e39aaeb169cfa9138459e6ff75cfaeb6d63ee1caec90c186eb7be1ff672c4174"
+      sha256 "6086cb0b566ca2a205bbdecfd157da7d351f9be9ddd97ceaec5bac9db98aa18e"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon-horizon_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8614aa9b3ddd2720b092a0bb10665fa7153703a6ad134141c07ab92add00ebfa"
+      sha256 "e7f20b36061b02e66e8d11ae75f6b6dbd18a2bacb848fbb8cf12d887ec80b17a"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon-horizon_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c26e0e34863bc4bb3800b4f65bd0fd159318a4cc0dfd686c56cbae3ed6cc589a"
+      sha256 "51d40a3f52f1e485802c7c3b45d155eb675ff0eb66bd6d59d6db1fad96cfae0c"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon-horizon_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bbc52d8fbfba6d2788acb16310cfcd4886b09d13039d2913d813c5b981f37065"
+      sha256 "9c11d2ab7441fcc3c928acf603902302566edcfbdde31022f66dcd398e53d0eb"
       url "https://github.com/mnemon-dev/mnemon/releases/download/v#{version}/mnemon-horizon_#{version}_linux_amd64.tar.gz"
     end
   end
